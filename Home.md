@@ -6,5 +6,20 @@ Once you've interpreted and cleaned up all the data from each sample you're read
 Signal Analysis using Universal Radio Hacker
 It is a tool for analyzing and attacking stateful wireless protocols
 1. Import the given signal file in URH.
+![URH1](https://github.com/BismaNa33m/DecodingRadioSignals/blob/main/urh1.png)
+
+2.	Signal interpretation: getting data out of raw signals
+
+![URH 2](https://github.com/BismaNa33m/DecodingRadioSignals/blob/main/urh2.png)
+
+3.	Signal analysis: message decoding, labeling of protocol fields
+
+![URH3](https://github.com/BismaNa33m/DecodingRadioSignals/blob/main/urh3.png)
+
+4.	Signal decoding and labeling
+
+![URH4](https://github.com/BismaNa33m/DecodingRadioSignals/blob/main/urh4.png)
+
+![URH5](https://github.com/BismaNa33m/DecodingRadioSignals/blob/main/urh5.png)
 
 
